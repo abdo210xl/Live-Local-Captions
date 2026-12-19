@@ -1,0 +1,5 @@
+sherpa-onnx
+numpy
+scipy
+PySide6-Essentials
+PyAudioWPatch

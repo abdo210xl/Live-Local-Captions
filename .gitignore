@@ -1,0 +1,13 @@
+# local environment and caches
+venv/
+__pycache__/
+*.pyc
+
+# downloaded models (fetched by src/download_models.py)
+models/*
+!models/README.txt
+
+# partial downloads and transcripts
+*.part
+*.tar.bz2
+captions_*.txt
