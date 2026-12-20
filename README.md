@@ -35,6 +35,24 @@ Built for interpreters and translators who need to read what was just said while
 2. Double-click **`src\setup.bat`** once. It creates the environment, installs the packages, and downloads the models into `models\`.
 3. Double-click **`src\run.bat`** to start.
 
+**If Windows shows a warning** ("Windows protected your PC") when you run a `.bat` file, that's Windows being cautious about any script downloaded from the internet. To avoid it, right-click the downloaded ZIP, choose **Properties**, tick **Unblock**, click OK, and only then unzip. Or click **More info**, then **Run anyway**. You can read both scripts first; they're short.
+
+<details>
+<summary>Prefer not to run the scripts? Do it manually</summary>
+
+Open Command Prompt in the `src` folder and run:
+
+```
+py -3.11 -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+python download_models.py
+python app.py
+```
+
+Next time, skip the first, third and fourth commands.
+</details>
+
 If the model download is slow or fails, you can download the archive in your browser
 (`sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17.tar.bz2` from the
 [sherpa-onnx asr-models release](https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models)),
